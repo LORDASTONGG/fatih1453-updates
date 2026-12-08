@@ -1,12 +1,13 @@
 {
-    "version":  "0.1.38",
+    "version":  "0.1.40",
     "news":  "Yeni Fatih 1453 playtest sürümü hazır.",
     "notes":  "Düzeltmeler ve iyileştirmeler.",
     "events":  "Yaklaşan etkinlikler burada duyurulacak.",
     "playtestOpen":  true,
-    "fullUrl":  "https://github.com/LORDASTONGG/fatih1453-updates/releases/download/v0.1.38/Fatih1453-full-v0.1.38.zip",
-    "fullSha256":  "328e05db9b1d61f7d0dee705a8d01d08795261b49c0d2f037e6a24496c59ca30",
-    "patchFrom":  "0.1.35",
-    "patchUrl":  "https://github.com/LORDASTONGG/fatih1453-updates/releases/download/v0.1.38/Fatih1453-patch-v0.1.38.zip",
-    "patchSha256":  "88a969a65da1c36be797c3f4576971c20b2f3babef7955f686685a7dbc91f6b6"
+    "fullUrl":  "https://github.com/LORDASTONGG/fatih1453-updates/releases/download/v0.1.40/Fatih1453-full-v0.1.40.zip",
+    "fullSha256":  "dea0d14d93cb58f0298fd7f572c50269d8c7e2d916fddef6b6fda570b1f33c90",
+    "patchFrom":  "0.1.38",
+    "patchUrl":  "https://github.com/LORDASTONGG/fatih1453-updates/releases/download/v0.1.40/Fatih1453-patch-v0.1.40.zip",
+    "patchSha256":  "bb12075774acffd9eb50feb982e564ab1576638cedada3019d2e3cbd88dc0b89",
+    "contentId":  "df2f4517f8674c73a5abb52eb319757d"
 }
